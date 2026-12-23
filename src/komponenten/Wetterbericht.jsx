@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useSprache } from '../i18n.jsx'
+import { useBlattGeste } from '../utils/blattgeste.js'
 import { beschreibeWetter, holeRennwetter, inVorhersage } from '../utils/wetter.js'
 import { canvasAlsBlob, schriftenBereit, zeichneWetterbild } from '../utils/wetterbild.js'
 
@@ -116,10 +117,17 @@ export default function Wetterbericht({ seriesName, rennen, streckenMap, zeiten,
     }
   }
 
+  const panelRef = useRef(null)
+  const overlayRef = useRef(null)
+  // Auf dem Handy ist dieses Panel ein Blatt: nach unten zuwischen,
+  // nach oben darin scrollen — wie beim Streckendetail.
+  useBlattGeste(panelRef, overlayRef, onClose)
+
   return (
     <>
-      <div className="panel-overlay" onClick={onClose} />
-      <section className="detail-panel" aria-label={t('wetterbericht')}>
+      <div className="panel-overlay" ref={overlayRef} onClick={onClose} />
+      <section className="detail-panel" ref={panelRef} aria-label={t('wetterbericht')}>
+        <div className="panel-griff" aria-hidden="true" />
         <button className="panel-schliessen" onClick={onClose} aria-label={t('schliessen')}>✕</button>
         <div className="panel-inhalt leaderboard-inhalt">
           <h2 className="panel-titel">{t('wetterbericht')}</h2>
