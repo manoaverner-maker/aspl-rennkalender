@@ -106,7 +106,13 @@ export default function RennListe({ eintraege, streckenMap, aktivId, onWahl, hin
                     {e.startzeit ? ' · ' + e.startzeit : ''}
                   </span>
                   <span className="karte-status-zeile">
-                    <span className={'badge badge-' + e.status}>
+                    {/* Nur das naechste Rennen wird farbig hervorgehoben —
+                        sonst schreien acht gleiche Badges um die Wette. */}
+                    <span
+                      className={
+                        'badge badge-' + e.status + (e.istNaechstes ? ' badge-naechstes' : '')
+                      }
+                    >
                       {statusText(e.status)}
                       {e.istNaechstes ? ' · ' + t('next') : ''}
                     </span>

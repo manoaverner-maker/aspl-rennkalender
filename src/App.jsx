@@ -57,6 +57,8 @@ export default function App() {
   const [flyZiel, setFlyZiel] = useState(null)
   const [leaderboardOffen, setLeaderboardOffen] = useState(false)
   const [wetterOffen, setWetterOffen] = useState(false)
+  // Nur fuer das Blatt auf dem Handy: auf dem Desktop steht die Liste ohnehin fest.
+  const [listeOffen, setListeOffen] = useState(false)
   const [neueVersion, setNeueVersion] = useState(false)
   // Alle ACC-Strecken sind standardmaessig sichtbar und klickbar;
   // der Toggle blendet sie bei Bedarf aus (?alle=0 als Deep-Link)
@@ -203,11 +205,18 @@ export default function App() {
     [kalenderMarker, accStrecken, alleStrecken]
   )
 
+  const anzahlRennen = useMemo(
+    () => eintraege.filter((e) => e.typ === 'rennen').length,
+    [eintraege]
+  )
+
   // Klick auf Marker oder Rennkarte: Globus fliegt zur Strecke, Panel oeffnet
   const waehleRennen = useCallback((eintrag) => {
     const strecke = streckenMap[eintrag.streckeId]
     if (!strecke) return
     setLeaderboardOffen(false)
+    // Auf dem Handy das Blatt zuziehen, sonst verdeckt es Globus und Panel
+    setListeOffen(false)
     setAktivesRennen({ ...eintrag, strecke })
     setFlyZiel({ lat: strecke.lat, lng: strecke.lng, key: Date.now() })
   }, [])
@@ -243,6 +252,54 @@ export default function App() {
               <span className="logo-sub">RENNKALENDER</span>
             </span>
           </a>
+          {/* Werkzeuge rechts in einer eigenen Gruppe: so bleibt die obere Zeile
+              auch auf dem Handy einzeilig, statt in vier Reihen umzubrechen. */}
+          <div className="kopf-aktionen">
+            <div className="icon-gruppe">
+              <button
+                className="pokal-button"
+                aria-label={t('meisterschaftAria')}
+                title={t('meisterschaftTitel')}
+                onClick={() => {
+                  setAktivesRennen(null)
+                  setLeaderboardOffen(true)
+                }}
+              >
+                🏆
+              </button>
+              <button
+                className="pokal-button"
+                aria-label={t('wetterberichtAria')}
+                title={t('wetterbericht')}
+                onClick={() => {
+                  setAktivesRennen(null)
+                  setWetterOffen(true)
+                }}
+              >
+                🌦️
+              </button>
+              <button
+                className="sprache-button"
+                onClick={umschalten}
+                title={t('spracheTitel')}
+                aria-label={t('spracheTitel')}
+              >
+                {sprache === 'de' ? 'EN' : 'DE'}
+              </button>
+            </div>
+            <a className="kopf-anmelden" href={SIMGRID_URL} target="_blank" rel="noreferrer">
+              <span aria-hidden="true">🏁</span>
+              <span className="anmelden-text">{t('anmelden')}</span>
+            </a>
+            <a className="kopf-domain" href="https://asplracing.com" target="_blank" rel="noreferrer">
+              asplracing.com
+            </a>
+          </div>
+        </div>
+
+        {/* Zweite Zeile: alles, was die Ansicht umschaltet. Auf schmalen
+            Bildschirmen seitlich scrollbar statt umgebrochen. */}
+        <div className="kopf-steuerung">
           <SeriesAuswahl
             saisons={saisons}
             saisonId={saisonId}
@@ -261,48 +318,9 @@ export default function App() {
               onClick={() => setAlleStrecken(!alleStrecken)}
             >
               <span className="toggle-punkt" aria-hidden="true" />
-              {/* Auf schmalen Bildschirmen nur "ACC" — die Kopfzeile traegt jetzt
-                  einen Knopf mehr und soll trotzdem einzeilig bleiben. */}
-              <span className="toggle-lang">{t('alleAcc')}</span>
-              <span className="toggle-kurz">ACC</span>
+              <span className="toggle-text">{t('alleAcc')}</span>
             </button>
           )}
-          <button
-            className="pokal-button"
-            aria-label={t('meisterschaftAria')}
-            title={t('meisterschaftTitel')}
-            onClick={() => {
-              setAktivesRennen(null)
-              setLeaderboardOffen(true)
-            }}
-          >
-            🏆
-          </button>
-          <button
-            className="pokal-button"
-            aria-label={t('wetterberichtAria')}
-            title={t('wetterbericht')}
-            onClick={() => {
-              setAktivesRennen(null)
-              setWetterOffen(true)
-            }}
-          >
-            🌦️
-          </button>
-          <button
-            className="sprache-button"
-            onClick={umschalten}
-            title={t('spracheTitel')}
-            aria-label={t('spracheTitel')}
-          >
-            {sprache === 'de' ? 'EN' : 'DE'}
-          </button>
-          <a className="kopf-anmelden" href={SIMGRID_URL} target="_blank" rel="noreferrer">
-            🏁 {t('anmelden')}
-          </a>
-          <a className="kopf-domain" href="https://asplracing.com" target="_blank" rel="noreferrer">
-            asplracing.com
-          </a>
         </div>
         <div className="racing-streifen" />
       </header>
@@ -319,8 +337,8 @@ export default function App() {
               onHintergrundKlick={schliessePanel}
               panelOffen={!!aktivesRennen}
             />
-          </section>
-          {/* Desktop: Overlay unten links am Globus — Mobile: eigene Zeile darunter */}
+          {/* Legende liegt jetzt auf dem Globus statt darunter: auf dem Handy
+              gewinnt das eine ganze Zeile Hoehe. */}
           <div className="legende">
               <span className="legende-item">
                 <span className="legende-punkt gefahren" /> {t('legGefahren')}
@@ -342,17 +360,38 @@ export default function App() {
                 </span>
               )}
           </div>
-          <RennListe
-            eintraege={eintraege}
-            streckenMap={streckenMap}
-            aktivId={aktivesRennen?.id}
-            onWahl={waehleRennen}
-            hinweis={kalender ? feld(kalender, 'hinweis') : undefined}
-            accStrecken={alleStrecken ? accStrecken : []}
-            siegerMap={siegerMap}
-            seriesId={kalender?.seriesId}
-            zeiten={kalender?.zeiten}
-          />
+          </section>
+
+          {/* Die Liste liegt als Karte ueber dem Globus. Auf dem Handy ist sie
+              ein Blatt, das am Griff hochgezogen wird — der Globus bleibt
+              dadurch gross, statt sich einen Streifen zu teilen. */}
+          <div className={'liste-huelle' + (listeOffen ? ' offen' : '')}>
+            <button
+              className="sheet-griff"
+              onClick={() => setListeOffen((o) => !o)}
+              aria-expanded={listeOffen}
+              aria-label={listeOffen ? t('listeSchliessen') : t('listeOeffnen')}
+            >
+              <span className="sheet-strich" aria-hidden="true" />
+              <span className="sheet-titel">
+                {kalender?.seriesName}
+                <small>{anzahlRennen} {anzahlRennen === 1 ? t('rennenEinz') : t('rennenMehrz')}</small>
+              </span>
+              <span className="sheet-pfeil" aria-hidden="true">⌃</span>
+            </button>
+            <RennListe
+              key={kalender?.saisonId + '-' + kalender?.seriesId}
+              eintraege={eintraege}
+              streckenMap={streckenMap}
+              aktivId={aktivesRennen?.id}
+              onWahl={waehleRennen}
+              hinweis={kalender ? feld(kalender, 'hinweis') : undefined}
+              accStrecken={alleStrecken ? accStrecken : []}
+              siegerMap={siegerMap}
+              seriesId={kalender?.seriesId}
+              zeiten={kalender?.zeiten}
+            />
+          </div>
         </main>
       )}
 
