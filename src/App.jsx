@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Globus from './komponenten/Globus.jsx'
 import RennListe from './komponenten/RennListe.jsx'
 import DetailPanel from './komponenten/DetailPanel.jsx'
@@ -12,6 +12,7 @@ import streckenDaten from './data/strecken.json'
 import { annotiereEintraege } from './utils/status.js'
 import { SIMGRID_URL } from './utils/links.js'
 import { useSprache } from './i18n.jsx'
+import { useBlattZiehen } from './utils/blattgeste.js'
 
 // Alle Kalender-Dateien automatisch einlesen: eine neue Saison/Series ist nur
 // eine neue JSON-Datei unter src/data/kalender/ — ohne Code-Aenderung.
@@ -59,6 +60,8 @@ export default function App() {
   const [wetterOffen, setWetterOffen] = useState(false)
   // Nur fuer das Blatt auf dem Handy: auf dem Desktop steht die Liste ohnehin fest.
   const [listeOffen, setListeOffen] = useState(false)
+  const huelleRef = useRef(null)
+  const griffRef = useRef(null)
   const [neueVersion, setNeueVersion] = useState(false)
   // Alle ACC-Strecken sind standardmaessig sichtbar und klickbar;
   // der Toggle blendet sie bei Bedarf aus (?alle=0 als Deep-Link)
@@ -205,6 +208,9 @@ export default function App() {
     [kalenderMarker, accStrecken, alleStrecken]
   )
 
+  // Blatt laesst sich ziehen, nicht nur antippen
+  useBlattZiehen(huelleRef, griffRef, listeOffen, setListeOffen)
+
   const anzahlRennen = useMemo(
     () => eintraege.filter((e) => e.typ === 'rennen').length,
     [eintraege]
@@ -241,8 +247,11 @@ export default function App() {
     return <Bildnachweise />
   }
 
+  // Liegt ein Panel oben, darf der Hintergrund nicht mitscrollen
+  const panelOffen = !!aktivesRennen || leaderboardOffen || wetterOffen
+
   return (
-    <div className="app">
+    <div className={'app' + (panelOffen ? ' panel-offen' : '')}>
       <header className="kopf">
         <div className="kopf-innen">
           <a className="logo" href="#/">
@@ -365,8 +374,9 @@ export default function App() {
           {/* Die Liste liegt als Karte ueber dem Globus. Auf dem Handy ist sie
               ein Blatt, das am Griff hochgezogen wird — der Globus bleibt
               dadurch gross, statt sich einen Streifen zu teilen. */}
-          <div className={'liste-huelle' + (listeOffen ? ' offen' : '')}>
+          <div className={'liste-huelle' + (listeOffen ? ' offen' : '')} ref={huelleRef}>
             <button
+              ref={griffRef}
               className="sheet-griff"
               onClick={() => setListeOffen((o) => !o)}
               aria-expanded={listeOffen}

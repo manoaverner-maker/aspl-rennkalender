@@ -1,6 +1,7 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { berechneFahrerwertung, berechneTeamwertung, punkte, maxPunkteProRennen, QUALI_BONUS } from '../utils/punkte.js'
 import { useSprache } from '../i18n.jsx'
+import { useBlattGeste } from '../utils/blattgeste.js'
 import ChampionBanner from './ChampionBanner.jsx'
 
 // Saisonverlauf eines Fahrers: Ergebnis + Punkte pro Rennen (klick im Leaderboard)
@@ -133,10 +134,17 @@ export default function Leaderboard({ saisonName, seriesId, seriesName, ergebnis
   // Fusszeile der jeweils angezeigten Tabelle (Stand + Herkunft).
   const aktiveTabelle = tab === 'teams' && seriesId === 'team' ? teamTabelle : fahrerTabelle
 
+  const panelRef = useRef(null)
+  const overlayRef = useRef(null)
+  // Auf dem Handy ist dieses Panel ein Blatt: nach unten zuwischen,
+  // nach oben darin scrollen — wie beim Streckendetail.
+  useBlattGeste(panelRef, overlayRef, onClose)
+
   return (
     <>
-      <div className="panel-overlay" onClick={onClose} />
-      <section className="detail-panel" aria-label={t('meisterschaft') + ' ' + seriesName}>
+      <div className="panel-overlay" ref={overlayRef} onClick={onClose} />
+      <section className="detail-panel" ref={panelRef} aria-label={t('meisterschaft') + ' ' + seriesName}>
+        <div className="panel-griff" aria-hidden="true" />
         <button className="panel-schliessen" onClick={onClose} aria-label={t('schliessen')}>
           ✕
         </button>

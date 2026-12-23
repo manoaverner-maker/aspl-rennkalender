@@ -423,6 +423,20 @@ a {
   transform: rotate(180deg);
 }
 
+/* Solange ein Panel offen ist, steht der Hintergrund still. Sonst landet die
+   Wischgeste auf iOS in der Rennliste dahinter, statt im offenen Fenster —
+   besonders dann, wenn dessen Inhalt kurz ist und nichts zu scrollen hat. */
+.app.panel-offen .rennliste {
+  overflow: hidden;
+  touch-action: none;
+}
+
+/* Der Griff nimmt die senkrechte Geste selbst entgegen, statt sie ans
+   Scrollen abzugeben — sonst laesst sich das Blatt nicht ziehen. */
+.sheet-griff {
+  touch-action: none;
+}
+
 .globus-container {
   position: absolute;
   inset: 0;
