@@ -12,11 +12,12 @@ function initialeSprache() {
 }
 
 // Laendernamen + Streckenrichtung (kleine, feste Mengen -> Map statt _en-Feld)
+// Schluessel ist der deutsche Name aus strecken.json — beide muessen gleich geschrieben sein.
 const LAND = {
-  Italien: 'Italy', Spanien: 'Spain', Oesterreich: 'Austria', USA: 'USA',
+  Italien: 'Italy', Spanien: 'Spain', Österreich: 'Austria', USA: 'USA',
   Deutschland: 'Germany', Grossbritannien: 'United Kingdom', Australien: 'Australia',
   Belgien: 'Belgium', Frankreich: 'France', Ungarn: 'Hungary', Niederlande: 'Netherlands',
-  Japan: 'Japan', Suedafrika: 'South Africa',
+  Japan: 'Japan', Südafrika: 'South Africa',
 }
 const RICHTUNG = {
   'Im Uhrzeigersinn': 'Clockwise',

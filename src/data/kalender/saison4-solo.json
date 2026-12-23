@@ -1,0 +1,65 @@
+{
+  "saisonId": "saison4",
+  "saisonName": "Saison 4",
+  "seriesId": "solo",
+  "seriesName": "Solo-Series",
+  "sortierung": 1,
+  "comingSoon": false,
+  "hinweis": "Alle Rennen mittwochs — Quali 20:30",
+  "hinweis_en": "All races on Wednesdays — quali 20:30",
+  "zeiten": {
+    "training": "19:30",
+    "quali": "20:30",
+    "rennstart": "20:50"
+  },
+  "eintraege": [
+    {
+      "typ": "rennen",
+      "runde": "R1",
+      "streckeId": "paulricard",
+      "datum": "2027-01-06"
+    },
+    {
+      "typ": "rennen",
+      "runde": "R2",
+      "streckeId": "suzuka",
+      "datum": "2027-01-13"
+    },
+    {
+      "typ": "rennen",
+      "runde": "R3",
+      "streckeId": "redbullring",
+      "datum": "2027-01-20"
+    },
+    {
+      "typ": "rennen",
+      "runde": "R4",
+      "streckeId": "bathurst",
+      "datum": "2027-01-27"
+    },
+    {
+      "typ": "rennen",
+      "runde": "R5",
+      "streckeId": "kyalami",
+      "datum": "2027-02-03"
+    },
+    {
+      "typ": "rennen",
+      "runde": "R6",
+      "streckeId": "lagunaseca",
+      "datum": "2027-02-10"
+    },
+    {
+      "typ": "rennen",
+      "runde": "R7",
+      "streckeId": "spa",
+      "datum": "2027-02-17"
+    },
+    {
+      "typ": "rennen",
+      "runde": "R8",
+      "streckeId": "nordschleife",
+      "datum": "2027-02-24"
+    }
+  ]
+}
