@@ -18,7 +18,6 @@
     ],
     "bilder": [
       "imola_1.jpg",
-      "imola_2.jpg",
       "imola_3.jpg",
       "imola_4.jpg",
       "imola_5.jpg"
@@ -50,7 +49,8 @@
       "barcelona_2.jpg",
       "barcelona_3.jpg",
       "barcelona_4.jpg",
-      "barcelona_5.jpg"
+      "barcelona_5.jpg",
+      "barcelona_6.jpg"
     ],
     "besonderheiten_en": [
       "Classic Formula 1 test track — every metre documented a thousand times over",
@@ -78,8 +78,7 @@
       "redbullring_1.jpg",
       "redbullring_2.jpg",
       "redbullring_3.jpg",
-      "redbullring_4.jpg",
-      "redbullring_5.jpg"
+      "redbullring_4.jpg"
     ],
     "besonderheiten_en": [
       "Only 10 corners, but around 65 metres of elevation change in Styria",
@@ -104,11 +103,10 @@
       "Rund 55 Meter Höhenunterschied auf nur 3.6 km — Achterbahn-Charakter"
     ],
     "bilder": [
-      "lagunaseca_1.jpg",
       "lagunaseca_2.jpg",
-      "lagunaseca_3.jpg",
+      "lagunaseca_5.jpg",
       "lagunaseca_4.jpg",
-      "lagunaseca_5.jpg"
+      "lagunaseca_1.jpg"
     ],
     "besonderheiten_en": [
       "The legendary Corkscrew: a blind turn-in, then about 18 metres of drop in a few metres",
@@ -166,7 +164,8 @@
       "donington_2.jpg",
       "donington_3.jpg",
       "donington_4.jpg",
-      "donington_5.jpg"
+      "donington_5.jpg",
+      "donington_6.jpg"
     ],
     "besonderheiten_en": [
       "Craner Curves: one of the fastest and finest downhill sweeps in Europe",
@@ -195,7 +194,9 @@
       "bathurst_2.jpg",
       "bathurst_3.jpg",
       "bathurst_4.jpg",
-      "bathurst_5.jpg"
+      "bathurst_5.jpg",
+      "bathurst_6.jpg",
+      "bathurst_7.jpg"
     ],
     "besonderheiten_en": [
       "The Chase and the Mountain section: 174 metres of elevation change, walls instead of run-off",
@@ -253,7 +254,8 @@
       "silverstone_2.jpg",
       "silverstone_3.jpg",
       "silverstone_4.jpg",
-      "silverstone_5.jpg"
+      "silverstone_5.jpg",
+      "silverstone_6.jpg"
     ],
     "besonderheiten_en": [
       "World-famous Maggotts-Becketts-Chapel complex",
@@ -278,11 +280,8 @@
       "Ehemaliger Austragungsort des Belgien-Grand-Prix (1973-1984)"
     ],
     "bilder": [
-      "zolder_1.jpg",
       "zolder_2.jpg",
-      "zolder_3.jpg",
-      "zolder_4.jpg",
-      "zolder_5.jpg"
+      "zolder_4.jpg"
     ],
     "besonderheiten_en": [
       "Technical, compact track with short straights",
@@ -311,7 +310,8 @@
       "brandshatch_2.jpg",
       "brandshatch_3.jpg",
       "brandshatch_4.jpg",
-      "brandshatch_5.jpg"
+      "brandshatch_5.jpg",
+      "brandshatch_6.jpg"
     ],
     "besonderheiten_en": [
       "Paddock Hill Bend: a fast downhill right-hander right after the start/finish",
@@ -397,8 +397,7 @@
       "hungaroring_1.jpg",
       "hungaroring_2.jpg",
       "hungaroring_3.jpg",
-      "hungaroring_4.jpg",
-      "hungaroring_5.jpg"
+      "hungaroring_4.jpg"
     ],
     "besonderheiten_en": [
       "Tight, twisty track with very few overtaking opportunities",
@@ -427,7 +426,8 @@
       "zandvoort_2.jpg",
       "zandvoort_3.jpg",
       "zandvoort_4.jpg",
-      "zandvoort_5.jpg"
+      "zandvoort_5.jpg",
+      "zandvoort_6.jpg"
     ],
     "besonderheiten_en": [
       "Steeply banked corners Tarzanbocht and Arie Luyendyk-Bocht",
@@ -452,11 +452,12 @@
       "Mit gut 7 km die längste Strecke im gesamten ACC-Streckenpool"
     ],
     "bilder": [
-      "spa_1.jpg",
-      "spa_2.jpg",
-      "spa_3.jpg",
+      "spa_5.jpg",
       "spa_4.jpg",
-      "spa_5.jpg"
+      "spa_3.jpg",
+      "spa_2.jpg",
+      "spa_6.jpg",
+      "spa_1.jpg"
     ],
     "besonderheiten_en": [
       "Eau Rouge/Raidillon: one of the most iconic corner sequences in motorsport",
@@ -510,10 +511,9 @@
       "Sehr schnelle, fliessende Streckenführung mit langen Geraden"
     ],
     "bilder": [
-      "snetterton_1.jpg",
       "snetterton_2.jpg",
       "snetterton_3.jpg",
-      "snetterton_4.jpg",
+      "snetterton_1.jpg",
       "snetterton_5.jpg"
     ],
     "besonderheiten_en": [
@@ -601,7 +601,9 @@
       "cota_2.jpg",
       "cota_3.jpg",
       "cota_4.jpg",
-      "cota_5.jpg"
+      "cota_5.jpg",
+      "cota_6.jpg",
+      "cota_7.jpg"
     ],
     "besonderheiten_en": [
       "One of only a handful of counter-clockwise circuits worldwide",
@@ -630,7 +632,8 @@
       "indianapolis_2.jpg",
       "indianapolis_3.jpg",
       "indianapolis_4.jpg",
-      "indianapolis_5.jpg"
+      "indianapolis_5.jpg",
+      "indianapolis_6.jpg"
     ],
     "besonderheiten_en": [
       "Combines part of the legendary banked oval with a technical infield",
@@ -659,7 +662,8 @@
       "watkinsglen_2.jpg",
       "watkinsglen_3.jpg",
       "watkinsglen_4.jpg",
-      "watkinsglen_5.jpg"
+      "watkinsglen_5.jpg",
+      "watkinsglen_6.jpg"
     ],
     "besonderheiten_en": [
       "The Boot: a unique, boot-shaped section of corners",
@@ -687,8 +691,7 @@
       "valencia_1.jpg",
       "valencia_2.jpg",
       "valencia_3.jpg",
-      "valencia_4.jpg",
-      "valencia_5.jpg"
+      "valencia_4.jpg"
     ],
     "besonderheiten_en": [
       "Tight, slow final chicane right before the start/finish",
@@ -718,11 +721,11 @@
       "Baulich Teil desselben Nürburgring-Komplexes wie die benachbarte GP-Strecke, aber komplett eigenes Layout"
     ],
     "bilder": [
-      "nordschleife_1.jpg",
+      "nordschleife_6.jpg",
+      "nordschleife_7.jpg",
+      "nordschleife_5.jpg",
       "nordschleife_2.jpg",
-      "nordschleife_3.jpg",
-      "nordschleife_4.jpg",
-      "nordschleife_5.jpg"
+      "nordschleife_1.jpg"
     ],
     "besonderheiten_en": [
       "Known as the \"Green Hell\" — one of the most demanding tracks in the world",

@@ -4,17 +4,10 @@
     "eintraege": [
       {
         "datei": "imola_1.jpg",
-        "titel": "2010-Imola RaceTrack Auto.jpg",
+        "titel": "Autodromo aerea poster",
         "autor": "Marpol",
         "lizenz": "Public domain",
-        "quelle": "https://commons.wikimedia.org/wiki/File:2010-Imola_RaceTrack_Auto.jpg"
-      },
-      {
-        "datei": "imola_2.jpg",
-        "titel": "2010-Imola RaceTrack Moto.JPG",
-        "autor": "Marpol",
-        "lizenz": "Public domain",
-        "quelle": "https://commons.wikimedia.org/wiki/File:2010-Imola_RaceTrack_Moto.JPG"
+        "quelle": "https://commons.wikimedia.org/wiki/File:Autodromo_aerea_poster.jpg"
       },
       {
         "datei": "imola_3.jpg",
@@ -51,10 +44,10 @@
       },
       {
         "datei": "barcelona_2.jpg",
-        "titel": "Motorada 2014 recta Circuit de Catalunya.JPG",
-        "autor": "Peprovira",
-        "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Motorada_2014_recta_Circuit_de_Catalunya.JPG"
+        "titel": "Pit Lane Entrance@circuitdeCatalunya",
+        "autor": "Pedroserafin",
+        "lizenz": "CC BY 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Pit_Lane_Entrance@circuitdeCatalunya.jpg"
       },
       {
         "datei": "barcelona_3.jpg",
@@ -76,6 +69,13 @@
         "autor": "Jose Ma Izquierdo Galiot",
         "lizenz": "CC BY 2.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:Circuit_de_Catalunya_Grandstand.jpg"
+      },
+      {
+        "datei": "barcelona_6.jpg",
+        "titel": "Circuit de Barcelona-Catalunya, April 19, 2018 SkySat (cropped)",
+        "autor": "Planet Labs, Inc.",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Circuit_de_Barcelona-Catalunya,_April_19,_2018_SkySat_(cropped).jpg"
       }
     ]
   },
@@ -105,30 +105,16 @@
       },
       {
         "datei": "redbullring_4.jpg",
-        "titel": "Euro 4 2024 - Red Bull Ring - Deagen Fairclough.jpg",
-        "autor": "Road Atlanta Turn 5",
-        "lizenz": "CC BY 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Euro_4_2024_-_Red_Bull_Ring_-_Deagen_Fairclough.jpg"
-      },
-      {
-        "datei": "redbullring_5.jpg",
-        "titel": "Euro 4 2024 - Red Bull Ring - Edu Robinson.jpg",
-        "autor": "Road Atlanta Turn 5",
-        "lizenz": "CC BY 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Euro_4_2024_-_Red_Bull_Ring_-_Edu_Robinson.jpg"
+        "titel": "Luftaufnahme (c)Red Bull Ring",
+        "autor": "Vanessa Machelett",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_(c)Red_Bull_Ring.jpg"
       }
     ]
   },
   {
     "strecke": "Laguna Seca",
     "eintraege": [
-      {
-        "datei": "lagunaseca_1.jpg",
-        "titel": "Riders about to enter the Corkscrew at Laguna Seca.jpg",
-        "autor": "Ray Rogers from Novato, United States",
-        "lizenz": "CC BY-SA 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Riders_about_to_enter_the_Corkscrew_at_Laguna_Seca_(42045589094).jpg"
-      },
       {
         "datei": "lagunaseca_2.jpg",
         "titel": "Laguna Seca's Corkscrew - 2014 (1).jpg",
@@ -137,11 +123,11 @@
         "quelle": "https://commons.wikimedia.org/wiki/File:Laguna_Seca%27s_Corkscrew_-_2014_(1).jpg"
       },
       {
-        "datei": "lagunaseca_3.jpg",
-        "titel": "Laguna Seca's Corkscrew - 2014 (2).jpg",
-        "autor": "菅野崇",
+        "datei": "lagunaseca_5.jpg",
+        "titel": "Laguna Seca - Corkscrew - Miata Spec Race.jpg",
+        "autor": "Figure8",
         "lizenz": "CC BY-SA 3.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Laguna_Seca%27s_Corkscrew_-_2014_(2).jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:Laguna_Seca_-_Corkscrew_-_Miata_Spec_Race.jpg"
       },
       {
         "datei": "lagunaseca_4.jpg",
@@ -151,11 +137,11 @@
         "quelle": "https://commons.wikimedia.org/wiki/File:Dani_Pedrosa_2012_Laguna_Seca_3.jpg"
       },
       {
-        "datei": "lagunaseca_5.jpg",
-        "titel": "Laguna Seca - Corkscrew - Miata Spec Race.jpg",
-        "autor": "Figure8",
+        "datei": "lagunaseca_1.jpg",
+        "titel": "LagunaSecaMay08",
+        "autor": "Gateman1997 (talk)",
         "lizenz": "CC BY-SA 3.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Laguna_Seca_-_Corkscrew_-_Miata_Spec_Race.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:LagunaSecaMay08.jpg"
       }
     ]
   },
@@ -185,17 +171,17 @@
       },
       {
         "datei": "nuerburgring_4.jpg",
-        "titel": "ADAC RAVENOL 24h Nuerburgring Gridwalk.jpg",
-        "autor": "BeeaBee",
-        "lizenz": "CC0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:ADAC_RAVENOL_24h_N%C3%BCrburgring_Gridwalk.jpg"
+        "titel": "Mercedes-Benz SLS AMG GT3 VLN 8 2010",
+        "autor": "Stefan Fliß",
+        "lizenz": "CC BY 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_GT3_VLN_8_2010.JPG"
       },
       {
         "datei": "nuerburgring_5.jpg",
-        "titel": "Nuerburgring, Coca-Cola-Kurve (1984).JPG",
-        "autor": "Lothar Spurzem",
-        "lizenz": "CC BY-SA 3.0 de",
-        "quelle": "https://commons.wikimedia.org/wiki/File:N%C3%BCrburgring,_Coca-Cola-Kurve_(1984-03-11_Sp_bearb).JPG"
+        "titel": "Nordschleife Brünnchen 201204061",
+        "autor": "BedaNo1",
+        "lizenz": "CC BY-SA 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Nordschleife_Br%C3%BCnnchen_201204061.JPG"
       }
     ]
   },
@@ -218,10 +204,10 @@
       },
       {
         "datei": "donington_3.jpg",
-        "titel": "Pitlane at Donington Park circuit - geograph.org.uk.jpg",
-        "autor": "TCExplorer",
-        "lizenz": "CC BY-SA 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Pitlane_at_Donington_Park_circuit_-_geograph.org.uk_-_7581173.jpg"
+        "titel": "Donington Park hill 2014",
+        "autor": "Officially_Mr_X (talk) (Uploads)",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Donington_Park_hill_2014.JPG"
       },
       {
         "datei": "donington_4.jpg",
@@ -236,6 +222,13 @@
         "autor": "darren price",
         "lizenz": "CC BY 2.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:Bentley_(15498710028).jpg"
+      },
+      {
+        "datei": "donington_6.jpg",
+        "titel": "DunlopBridge",
+        "autor": "Mariegriffiths at English Wikipedia",
+        "lizenz": "CC BY-SA 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:DunlopBridge.JPG"
       }
     ]
   },
@@ -272,10 +265,24 @@
       },
       {
         "datei": "bathurst_5.jpg",
-        "titel": "Bathurst NSW, panorama.jpg",
-        "autor": "R Walker",
-        "lizenz": "CC BY 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Bathurst_NSW,_panorama.jpg"
+        "titel": "Mostert Morris 2014 Bathurst 1000",
+        "autor": "Kytabu",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Mostert_Morris_2014_Bathurst_1000.JPG"
+      },
+      {
+        "datei": "bathurst_6.jpg",
+        "titel": "Bathurst 1000 2005 3",
+        "autor": "Benchill",
+        "lizenz": "CC BY-SA 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Bathurst_1000_2005_3.jpg"
+      },
+      {
+        "datei": "bathurst_7.jpg",
+        "titel": "Murray's Corner Mount Panorama",
+        "autor": "Shane",
+        "lizenz": "CC BY-SA 2.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Murray%27s_Corner_Mount_Panorama.jpg"
       }
     ]
   },
@@ -291,17 +298,17 @@
       },
       {
         "datei": "monza_2.jpg",
-        "titel": "Autodromo Nazionale di Monza, Italy (Ank Kumar) 01.jpg",
-        "autor": "Ank Kumar",
-        "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Autodromo_Nazionale_di_Monza,_Italy_(Ank_Kumar)_01.jpg"
+        "titel": "Monza banking 2003",
+        "autor": "Dino246 at English Wikipedia",
+        "lizenz": "Public domain",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Monza_banking_2003.JPG"
       },
       {
         "datei": "monza_3.jpg",
-        "titel": "Autodromo Nazionale di Monza, Italy (Ank Kumar) 02.jpg",
-        "autor": "Ank Kumar",
+        "titel": "Autodromo Nazionale Monza, April 22, 2018 SkySat (cropped)",
+        "autor": "Planet Labs, Inc.",
         "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Autodromo_Nazionale_di_Monza,_Italy_(Ank_Kumar)_02.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:Autodromo_Nazionale_Monza,_April_22,_2018_SkySat_(cropped).jpg"
       },
       {
         "datei": "monza_4.jpg",
@@ -324,10 +331,10 @@
     "eintraege": [
       {
         "datei": "silverstone_1.jpg",
-        "titel": "Marc Márquez 2021 Silverstone 3.jpg",
-        "autor": "Box Repsol",
-        "lizenz": "CC BY 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Marc_M%C3%A1rquez_2021_Silverstone_3.jpg"
+        "titel": "Evolution of Silverstone Grand Prix Circuit 1949 to present",
+        "autor": "Tom McKay",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Evolution_of_Silverstone_Grand_Prix_Circuit_1949_to_present.png"
       },
       {
         "datei": "silverstone_2.jpg",
@@ -352,23 +359,23 @@
       },
       {
         "datei": "silverstone_5.jpg",
-        "titel": "Pol Espargaró 2021 Silverstone 3.jpg",
-        "autor": "Box Repsol",
+        "titel": "2024 British Grand Prix, Hamilton (5)",
+        "autor": "Jen Ross",
         "lizenz": "CC BY 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Pol_Espargar%C3%B3_2021_Silverstone_3.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix,_Hamilton_(5).jpg"
+      },
+      {
+        "datei": "silverstone_6.jpg",
+        "titel": "Cal Crutchlow 2010 SBK Silverstone 2",
+        "autor": "motoracereports",
+        "lizenz": "CC BY 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Cal_Crutchlow_2010_SBK_Silverstone_2.jpg"
       }
     ]
   },
   {
     "strecke": "Zolder",
     "eintraege": [
-      {
-        "datei": "zolder_1.jpg",
-        "titel": "Zolder racetrack aerial.jpg",
-        "autor": "Lieven Smits",
-        "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Zolder_racetrack_aerial.jpg"
-      },
       {
         "datei": "zolder_2.jpg",
         "titel": "Camaro V8 Racing.jpg",
@@ -377,25 +384,11 @@
         "quelle": "https://commons.wikimedia.org/wiki/File:Camaro_V8_Racing.jpg"
       },
       {
-        "datei": "zolder_3.jpg",
-        "titel": "Mike Parisy au volant d'une SECMA F16 ! Circuit Paul Armagnac, Nogaro le 14 mars 2014. Image Picture Photo (13162586005).jpg",
-        "autor": "Grand Parc - Bordeaux, France from France",
-        "lizenz": "CC BY 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Mike_Parisy_au_volant_d%27une_SECMA_F16_!_Circuit_Paul_Armagnac,_Nogaro_le_14_mars_2014._Image_Picture_Photo_(13162586005).jpg"
-      },
-      {
         "datei": "zolder_4.jpg",
         "titel": "Audi R8 GT4.jpg",
         "autor": "Poppo154",
         "lizenz": "CC BY-SA 4.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:Audi_R8_GT4.jpg"
-      },
-      {
-        "datei": "zolder_5.jpg",
-        "titel": "Mike Parisy au volant d'une SECMA F16 ! Circuit Paul Armagnac, Nogaro le 14 mars 2014. Image Picture Photo (13162822245).jpg",
-        "autor": "Grand Parc - Bordeaux, France from France",
-        "lizenz": "CC BY 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Mike_Parisy_au_volant_d%27une_SECMA_F16_!_Circuit_Paul_Armagnac,_Nogaro_le_14_mars_2014._Image_Picture_Photo_(13162822245).jpg"
       }
     ]
   },
@@ -436,6 +429,13 @@
         "autor": "Matt Buck from London, United Kingdom",
         "lizenz": "CC BY-SA 2.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:2018_Deutsche_Tourenwagen_Masters,_Brands_Hatch_(43751001510).jpg"
+      },
+      {
+        "datei": "brandshatch_6.jpg",
+        "titel": "BTCC Brands06 PaddockHill",
+        "autor": "Russell Trow",
+        "lizenz": "CC BY 2.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:BTCC_Brands06_PaddockHill.jpg"
       }
     ]
   },
@@ -491,17 +491,17 @@
       },
       {
         "datei": "paulricard_2.jpg",
-        "titel": "ABS04639.jpg",
-        "autor": "Barrexp",
-        "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:ABS04639.jpg"
+        "titel": "United Autosports Audi Series",
+        "autor": "United Autosports",
+        "lizenz": "CC BY-SA 2.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:United_Autosports_Audi_Series.jpg"
       },
       {
         "datei": "paulricard_3.jpg",
-        "titel": "ABS06493.jpg",
-        "autor": "Barrexp",
-        "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:ABS06493.jpg"
+        "titel": "Pescarolo 6h",
+        "autor": "Aurélien Vialatte",
+        "lizenz": "CC BY-SA 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Pescarolo_6h.jpg"
       },
       {
         "datei": "paulricard_4.jpg",
@@ -512,10 +512,10 @@
       },
       {
         "datei": "paulricard_5.jpg",
-        "titel": "Philippe Manoeuvre.jpg",
-        "autor": "Eric HOUDAS",
+        "titel": "Circuit Paul Ricard, April 22, 2018 SkySat (cropped)",
+        "autor": "Planet Labs, Inc.",
         "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Philippe_Manoeuvre.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:Circuit_Paul_Ricard,_April_22,_2018_SkySat_(cropped).jpg"
       }
     ]
   },
@@ -524,38 +524,31 @@
     "eintraege": [
       {
         "datei": "hungaroring_1.jpg",
-        "titel": "Hungary Formula One Circuit, Hungaroring (Ank Kumar) 01.jpg",
-        "autor": "Ank Kumar",
+        "titel": "Hungaroring 2020",
+        "autor": "VargaA",
         "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Hungary_Formula_One_Circuit,_Hungaroring_(Ank_Kumar)_01.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:Hungaroring_2020.jpg"
       },
       {
         "datei": "hungaroring_2.jpg",
-        "titel": "Hungary Formula One Circuit, Hungaroring (Ank Kumar) 04.jpg",
-        "autor": "Ank Kumar",
-        "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Hungary_Formula_One_Circuit,_Hungaroring_(Ank_Kumar)_04.jpg"
+        "titel": "F1 drivers parade Hungary 2015",
+        "autor": "Conradder",
+        "lizenz": "CC BY 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:F1_drivers_parade_Hungary_2015.jpg"
       },
       {
         "datei": "hungaroring_3.jpg",
-        "titel": "Hungary Formula One Circuit, Hungaroring (Ank Kumar) 05.jpg",
-        "autor": "Ank Kumar",
+        "titel": "Hungaroring , Budapest (Ank kumar) 03",
+        "autor": "Ank kumar",
         "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Hungary_Formula_One_Circuit,_Hungaroring_(Ank_Kumar)_05.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:Hungaroring_,_Budapest_(Ank_kumar)_03.jpg"
       },
       {
         "datei": "hungaroring_4.jpg",
-        "titel": "Hungary Formula One Circuit, Hungaroring (Ank Kumar) 07.jpg",
+        "titel": "Hungaroring, Budapest 01",
         "autor": "Ank Kumar",
         "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Hungary_Formula_One_Circuit,_Hungaroring_(Ank_Kumar)_07.jpg"
-      },
-      {
-        "datei": "hungaroring_5.jpg",
-        "titel": "Hungary Formula One Circuit, Hungaroring (Ank Kumar) 08.jpg",
-        "autor": "Ank Kumar",
-        "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Hungary_Formula_One_Circuit,_Hungaroring_(Ank_Kumar)_08.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:Hungaroring,_Budapest_01.jpg"
       }
     ]
   },
@@ -585,10 +578,10 @@
       },
       {
         "datei": "zandvoort_4.jpg",
-        "titel": "Circuit Park Zandvoort aerial photo.jpg",
-        "autor": "Quistnix",
-        "lizenz": "CC BY-SA 3.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Circuit_Park_Zandvoort_aerial_photo.jpg"
+        "titel": "Circuit Zandvoort motorsport race track in the Netherlands (46940292845)",
+        "autor": "dronepicr",
+        "lizenz": "CC BY 2.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Circuit_Zandvoort_motorsport_race_track_in_the_Netherlands_(46940292845).jpg"
       },
       {
         "datei": "zandvoort_5.jpg",
@@ -596,6 +589,13 @@
         "autor": "Steve Knight",
         "lizenz": "CC BY 2.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:Zandvoort_motor_racing_circuit.jpg"
+      },
+      {
+        "datei": "zandvoort_6.jpg",
+        "titel": "Circuit Park Zandvoort from air 2016-08-24",
+        "autor": "Otto Karikoski",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Circuit_Park_Zandvoort_from_air_2016-08-24.jpg"
       }
     ]
   },
@@ -603,18 +603,18 @@
     "strecke": "Spa-Francorchamps",
     "eintraege": [
       {
-        "datei": "spa_1.jpg",
-        "titel": "2022 6 Hours of Spa-Francorchamps - Eau Rouge Corner.jpg",
-        "autor": "United Autosports",
-        "lizenz": "CC BY-SA 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:2022_6_Hours_of_Spa-Francorchamps_-_Eau_Rouge_Corner.jpg"
+        "datei": "spa_5.jpg",
+        "titel": "24H Series 2023 Spa Misc.jpg",
+        "autor": "Lukas Raich",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:24H_Series_2023_Spa_Misc.jpg"
       },
       {
-        "datei": "spa_2.jpg",
-        "titel": "2022 6 Hours of Spa-Francorchamps - Eau Rouge Corner stands.jpg",
-        "autor": "United Autosports",
-        "lizenz": "CC BY-SA 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:2022_6_Hours_of_Spa-Francorchamps_-_Eau_Rouge_Corner_stands.jpg"
+        "datei": "spa_4.jpg",
+        "titel": "Eau Rouge01",
+        "autor": "Utilisateur:Bel Adone",
+        "lizenz": "Public domain",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Eau_Rouge01.jpg"
       },
       {
         "datei": "spa_3.jpg",
@@ -624,18 +624,25 @@
         "quelle": "https://commons.wikimedia.org/wiki/File:Eau_Rouge_at_Spa_Francorchamps.jpg"
       },
       {
-        "datei": "spa_4.jpg",
-        "titel": "2023 6 Hours of Spa-Francorchamps Cadillac Racing Cadillac V-Series.R No.3 (DSC09785).jpg",
-        "autor": "MarcelX42",
-        "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:2023_6_Hours_of_Spa-Francorchamps_Cadillac_Racing_Cadillac_V-Series.R_No.3_(DSC09785).jpg"
+        "datei": "spa_2.jpg",
+        "titel": "2022 6 Hours of Spa-Francorchamps - Eau Rouge Corner stands.jpg",
+        "autor": "United Autosports",
+        "lizenz": "CC BY-SA 2.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:2022_6_Hours_of_Spa-Francorchamps_-_Eau_Rouge_Corner_stands.jpg"
       },
       {
-        "datei": "spa_5.jpg",
-        "titel": "24H Series 2023 Spa Misc.jpg",
-        "autor": "Lukas Raich",
+        "datei": "spa_6.jpg",
+        "titel": "Circuit de Spa-Francorchamps, April 22, 2018 SkySat (cropped)",
+        "autor": "Planet Labs, Inc.",
         "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:24H_Series_2023_Spa_Misc.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:Circuit_de_Spa-Francorchamps,_April_22,_2018_SkySat_(cropped).jpg"
+      },
+      {
+        "datei": "spa_1.jpg",
+        "titel": "2022 6 Hours of Spa-Francorchamps - Eau Rouge Corner.jpg",
+        "autor": "United Autosports",
+        "lizenz": "CC BY-SA 2.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:2022_6_Hours_of_Spa-Francorchamps_-_Eau_Rouge_Corner.jpg"
       }
     ]
   },
@@ -644,10 +651,10 @@
     "eintraege": [
       {
         "datei": "oultonpark_1.jpg",
-        "titel": "BTCC Round 4 @ Oulton Park (9049774235).jpg",
-        "autor": "Simon Hill2013",
-        "lizenz": "CC BY 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:BTCC_Round_4_@_Oulton_Park_(9049774235).jpg"
+        "titel": "Jake Rosenzweig Oulton Park (Knickerbrook)",
+        "autor": "Skully Collins",
+        "lizenz": "CC BY-SA 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Jake_Rosenzweig_Oulton_Park_(Knickerbrook).JPG"
       },
       {
         "datei": "oultonpark_2.jpg",
@@ -683,13 +690,6 @@
     "strecke": "Snetterton",
     "eintraege": [
       {
-        "datei": "snetterton_1.jpg",
-        "titel": "On the grid at Snetterton - geograph.org.uk - 7766994.jpg",
-        "autor": "TCExplorer",
-        "lizenz": "CC BY-SA 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:On_the_grid_at_Snetterton_-_geograph.org.uk_-_7766994.jpg"
-      },
-      {
         "datei": "snetterton_2.jpg",
         "titel": "Jaguar F-Type SVR GT4, McCulley, George, Snetterton 2018, British GT.jpg",
         "autor": "Philip Nottingham",
@@ -704,11 +704,11 @@
         "quelle": "https://commons.wikimedia.org/wiki/File:McLaren_570S_GT4,_British_GT,_Snetterton_2018.jpg"
       },
       {
-        "datei": "snetterton_4.jpg",
-        "titel": "Bentley Straight, Snetterton - geograph.org.uk - 7783372.jpg",
+        "datei": "snetterton_1.jpg",
+        "titel": "On the grid at Snetterton - geograph.org.uk - 7766994.jpg",
         "autor": "TCExplorer",
         "lizenz": "CC BY-SA 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Bentley_Straight,_Snetterton_-_geograph.org.uk_-_7783372.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:On_the_grid_at_Snetterton_-_geograph.org.uk_-_7766994.jpg"
       },
       {
         "datei": "snetterton_5.jpg",
@@ -731,17 +731,17 @@
       },
       {
         "datei": "suzuka_2.jpg",
-        "titel": "Seishonen No Mori Koen, Suzuka, Mie 青少年の森公園 - panoramio.jpg",
-        "autor": "carloshonda",
-        "lizenz": "CC BY 3.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Seishonen_No_Mori_Koen,_Suzuka,_Mie_%E9%9D%92%E5%B0%91%E5%B9%B4%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92_-_panoramio.jpg"
+        "titel": "F1 2014 JAP Lewis Hamilton 4968",
+        "autor": "Takayuki Suzuki",
+        "lizenz": "CC BY-SA 2.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:F1_2014_JAP_Lewis_Hamilton_4968.jpg"
       },
       {
         "datei": "suzuka_3.jpg",
-        "titel": "Seishonen No Mori Koen, Suzuka, Mie 青少年の森公園 - panoramio (2).jpg",
-        "autor": "carloshonda",
-        "lizenz": "CC BY 3.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Seishonen_No_Mori_Koen,_Suzuka,_Mie_%E9%9D%92%E5%B0%91%E5%B9%B4%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92_-_panoramio_(2).jpg"
+        "titel": "Suzuka Circuit 2006",
+        "autor": "shiraga from Osaka, JAPAN",
+        "lizenz": "CC BY 2.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Suzuka_Circuit_2006.jpg"
       },
       {
         "datei": "suzuka_4.jpg",
@@ -836,6 +836,20 @@
         "autor": "Spheroidite",
         "lizenz": "CC0",
         "quelle": "https://commons.wikimedia.org/wiki/File:Circuit_of_the_Americas_aerial_view_from_WN4430.jpg"
+      },
+      {
+        "datei": "cota_6.jpg",
+        "titel": "2018 US Grand Prix at the Circuit of the Americas",
+        "autor": "HoverVan",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:2018_US_Grand_Prix_at_the_Circuit_of_the_Americas.jpg"
+      },
+      {
+        "datei": "cota_7.jpg",
+        "titel": "Main straight and turn 1 hill, Circuit of the Americas",
+        "autor": "Lars Plougmann",
+        "lizenz": "CC BY-SA 2.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Main_straight_and_turn_1_hill,_Circuit_of_the_Americas.jpg"
       }
     ]
   },
@@ -876,6 +890,13 @@
         "autor": "Tech. Sgt. Ryan Conroy",
         "lizenz": "Public domain",
         "quelle": "https://commons.wikimedia.org/wiki/File:Air_Force_represented_during_historic_Indianapolis_Motor_Speedway_doubleheader_(58).jpg"
+      },
+      {
+        "datei": "indianapolis_6.jpg",
+        "titel": "2016 Red Bull Air Race of Indianapolis, Indianapolis Motor Speedway, Indianapolis",
+        "autor": "Agencia CNT de Noticias",
+        "lizenz": "CC BY 2.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:2016_Red_Bull_Air_Race_of_Indianapolis,_Indianapolis_Motor_Speedway,_Indianapolis.jpg"
       }
     ]
   },
@@ -884,10 +905,10 @@
     "eintraege": [
       {
         "datei": "watkinsglen_1.jpg",
-        "titel": "Race track under pass tunnel (6061269632).jpg",
-        "autor": "Chris Waits",
-        "lizenz": "CC BY 2.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Race_track_under_pass_tunnel_(6061269632).jpg"
+        "titel": "Cars drive through the Esses during the 2014 Sahlen's Six Hours of The Glen",
+        "autor": "Pstark1",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Cars_drive_through_the_Esses_during_the_2014_Sahlen%27s_Six_Hours_of_The_Glen.jpg"
       },
       {
         "datei": "watkinsglen_2.jpg",
@@ -916,6 +937,13 @@
         "autor": "SmackJam",
         "lizenz": "CC BY-SA 4.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:Heimann_MX-5_WGI23.jpg"
+      },
+      {
+        "datei": "watkinsglen_6.jpg",
+        "titel": "Marcos Ambrose Celebrating winning the 2012 Finger Lakes 355 at the Glen",
+        "autor": "Mo2010",
+        "lizenz": "CC BY-SA 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Marcos_Ambrose_Celebrating_winning_the_2012_Finger_Lakes_355_at_the_Glen.jpg"
       }
     ]
   },
@@ -949,13 +977,6 @@
         "autor": "Sentoan",
         "lizenz": "CC BY-SA 4.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:Ignacio_Montenegro_TCR_Europe_2024.jpg"
-      },
-      {
-        "datei": "valencia_5.jpg",
-        "titel": "Recuenco Team Copa Racer 2022.jpg",
-        "autor": "Sentoan",
-        "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:Recuenco_Team_Copa_Racer_2022.jpg"
       }
     ]
   },
@@ -963,11 +984,25 @@
     "strecke": "Nordschleife",
     "eintraege": [
       {
-        "datei": "nordschleife_1.jpg",
-        "titel": "ADAC RAVENOL 24h Nürburgring Gridwalk.jpg",
+        "datei": "nordschleife_6.jpg",
+        "titel": "Nordschleife Brünnchen 201204061",
+        "autor": "BedaNo1",
+        "lizenz": "CC BY-SA 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Nordschleife_Br%C3%BCnnchen_201204061.JPG"
+      },
+      {
+        "datei": "nordschleife_7.jpg",
+        "titel": "Mercedes-Benz SLS AMG GT3 VLN 8 2010",
+        "autor": "Stefan Fliß",
+        "lizenz": "CC BY 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_GT3_VLN_8_2010.JPG"
+      },
+      {
+        "datei": "nordschleife_5.jpg",
+        "titel": "ADAC RAVENOL 24h Nürburgring Gridwalk 02.jpg",
         "autor": "BeeaBee",
         "lizenz": "CC0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:ADAC_RAVENOL_24h_N%C3%BCrburgring_Gridwalk.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:ADAC_RAVENOL_24h_N%C3%BCrburgring_Gridwalk_02.jpg"
       },
       {
         "datei": "nordschleife_2.jpg",
@@ -977,25 +1012,11 @@
         "quelle": "https://commons.wikimedia.org/wiki/File:N%C3%BCrburg_Germany_Fahrsicherheitszentrum-N%C3%BCrburgring-07a.jpg"
       },
       {
-        "datei": "nordschleife_3.jpg",
-        "titel": "Nürburgring Boxengasse Panorama.jpg",
-        "autor": "Raimond Spekking",
-        "lizenz": "CC BY-SA 4.0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:N%C3%BCrburgring_Boxengasse_Panorama.jpg"
-      },
-      {
-        "datei": "nordschleife_4.jpg",
-        "titel": "Nürburgring, Vogelschauansicht, Eugen Felle, 1927.jpg",
-        "autor": "Eugen Felle",
-        "lizenz": "Public domain",
-        "quelle": "https://commons.wikimedia.org/wiki/File:N%C3%BCrburgring,_Vogelschauansicht,_Eugen_Felle,_1927.jpg"
-      },
-      {
-        "datei": "nordschleife_5.jpg",
-        "titel": "ADAC RAVENOL 24h Nürburgring Gridwalk 02.jpg",
+        "datei": "nordschleife_1.jpg",
+        "titel": "ADAC RAVENOL 24h Nürburgring Gridwalk.jpg",
         "autor": "BeeaBee",
         "lizenz": "CC0",
-        "quelle": "https://commons.wikimedia.org/wiki/File:ADAC_RAVENOL_24h_N%C3%BCrburgring_Gridwalk_02.jpg"
+        "quelle": "https://commons.wikimedia.org/wiki/File:ADAC_RAVENOL_24h_N%C3%BCrburgring_Gridwalk.jpg"
       }
     ]
   }
