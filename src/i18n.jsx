@@ -12,11 +12,12 @@ function initialeSprache() {
 }
 
 // Laendernamen + Streckenrichtung (kleine, feste Mengen -> Map statt _en-Feld)
+// Schluessel ist der deutsche Name aus strecken.json — beide muessen gleich geschrieben sein.
 const LAND = {
-  Italien: 'Italy', Spanien: 'Spain', Oesterreich: 'Austria', USA: 'USA',
+  Italien: 'Italy', Spanien: 'Spain', Österreich: 'Austria', USA: 'USA',
   Deutschland: 'Germany', Grossbritannien: 'United Kingdom', Australien: 'Australia',
   Belgien: 'Belgium', Frankreich: 'France', Ungarn: 'Hungary', Niederlande: 'Netherlands',
-  Japan: 'Japan', Suedafrika: 'South Africa',
+  Japan: 'Japan', Südafrika: 'South Africa',
 }
 const RICHTUNG = {
   'Im Uhrzeigersinn': 'Clockwise',
@@ -33,6 +34,10 @@ const T = {
     meisterschaftAria: 'Meisterschaft anzeigen',
     meisterschaftTitel: 'Meisterschaft / Leaderboard',
     globusAria: '3D-Globus mit Rennstrecken',
+    listeOeffnen: 'Rennliste öffnen',
+    listeSchliessen: 'Rennliste schliessen',
+    rennenEinz: 'Rennen',
+    rennenMehrz: 'Rennen',
     saisonWaehlen: 'Saison wählen',
     seriesWaehlen: 'Series wählen',
     spracheTitel: 'Sprache: Deutsch — auf Englisch wechseln',
@@ -181,6 +186,10 @@ const T = {
     meisterschaftAria: 'Show championship',
     meisterschaftTitel: 'Championship / Leaderboard',
     globusAria: '3D globe with race tracks',
+    listeOeffnen: 'Open race list',
+    listeSchliessen: 'Close race list',
+    rennenEinz: 'race',
+    rennenMehrz: 'races',
     saisonWaehlen: 'Select season',
     seriesWaehlen: 'Select series',
     spracheTitel: 'Language: English — switch to German',

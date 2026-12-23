@@ -14,11 +14,10 @@
     "eroeffnung": 1953,
     "besonderheiten": [
       "Eine der wenigen Strecken, die gegen den Uhrzeigersinn gefahren werden",
-      "Beruechtigte Kurvenfolgen: Tamburello, Acque Minerali und Variante Alta"
+      "Berüchtigte Kurvenfolgen: Tamburello, Acque Minerali und Variante Alta"
     ],
     "bilder": [
       "imola_1.jpg",
-      "imola_2.jpg",
       "imola_3.jpg",
       "imola_4.jpg",
       "imola_5.jpg"
@@ -50,7 +49,8 @@
       "barcelona_2.jpg",
       "barcelona_3.jpg",
       "barcelona_4.jpg",
-      "barcelona_5.jpg"
+      "barcelona_5.jpg",
+      "barcelona_6.jpg"
     ],
     "besonderheiten_en": [
       "Classic Formula 1 test track — every metre documented a thousand times over",
@@ -61,7 +61,7 @@
     "id": "redbullring",
     "name": "Red Bull Ring",
     "kurzname": "Red Bull Ring",
-    "land": "Oesterreich",
+    "land": "Österreich",
     "flagge": "🇦🇹",
     "lat": 47.2197,
     "lng": 14.7647,
@@ -71,15 +71,14 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1969,
     "besonderheiten": [
-      "Nur 10 Kurven, aber rund 65 Meter Hoehenunterschied in der Steiermark",
-      "Kurze Runde mit drei harten Bremszonen — Ueberholfestival garantiert"
+      "Nur 10 Kurven, aber rund 65 Meter Höhenunterschied in der Steiermark",
+      "Kurze Runde mit drei harten Bremszonen — Überholfestival garantiert"
     ],
     "bilder": [
       "redbullring_1.jpg",
       "redbullring_2.jpg",
       "redbullring_3.jpg",
-      "redbullring_4.jpg",
-      "redbullring_5.jpg"
+      "redbullring_4.jpg"
     ],
     "besonderheiten_en": [
       "Only 10 corners, but around 65 metres of elevation change in Styria",
@@ -100,15 +99,14 @@
     "richtung": "Gegen den Uhrzeigersinn",
     "eroeffnung": 1957,
     "besonderheiten": [
-      "Die legendaere Corkscrew: blindes Einlenken, dann ca. 18 Meter Gefaelle auf wenigen Metern",
-      "Rund 55 Meter Hoehenunterschied auf nur 3.6 km — Achterbahn-Charakter"
+      "Die legendäre Corkscrew: blindes Einlenken, dann ca. 18 Meter Gefälle auf wenigen Metern",
+      "Rund 55 Meter Höhenunterschied auf nur 3.6 km — Achterbahn-Charakter"
     ],
     "bilder": [
-      "lagunaseca_1.jpg",
       "lagunaseca_2.jpg",
-      "lagunaseca_3.jpg",
+      "lagunaseca_5.jpg",
       "lagunaseca_4.jpg",
-      "lagunaseca_5.jpg"
+      "lagunaseca_1.jpg"
     ],
     "besonderheiten_en": [
       "The legendary Corkscrew: a blind turn-in, then about 18 metres of drop in a few metres",
@@ -117,8 +115,8 @@
   },
   {
     "id": "nuerburgring",
-    "name": "Nuerburgring GP-Strecke",
-    "kurzname": "Nuerburgring",
+    "name": "Nürburgring GP-Strecke",
+    "kurzname": "Nürburgring",
     "land": "Deutschland",
     "flagge": "🇩🇪",
     "lat": 50.3356,
@@ -129,7 +127,7 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1984,
     "besonderheiten": [
-      "GP-Strecke direkt neben der beruehmten Nordschleife in der Eifel",
+      "GP-Strecke direkt neben der berühmten Nordschleife in der Eifel",
       "Enge Mercedes-Arena und wechselhaftes Eifelwetter als Zusatzgegner"
     ],
     "bilder": [
@@ -158,7 +156,7 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1931,
     "besonderheiten": [
-      "Craner Curves: eines der schnellsten und schoensten Bergab-Kurvengeschlaenge Europas",
+      "Craner Curves: eines der schnellsten und schönsten Bergab-Kurvengeschlänge Europas",
       "Traditionskurs von 1931 — Schauplatz von Sennas Regen-Wunderrunde 1993"
     ],
     "bilder": [
@@ -166,7 +164,8 @@
       "donington_2.jpg",
       "donington_3.jpg",
       "donington_4.jpg",
-      "donington_5.jpg"
+      "donington_5.jpg",
+      "donington_6.jpg"
     ],
     "besonderheiten_en": [
       "Craner Curves: one of the fastest and finest downhill sweeps in Europe",
@@ -187,15 +186,17 @@
     "richtung": "Gegen den Uhrzeigersinn",
     "eroeffnung": 1938,
     "besonderheiten": [
-      "The Chase und der Mountain-Abschnitt: 174 Meter Hoehenunterschied, Mauern statt Auslaufzonen",
-      "Im Alltag eine oeffentliche Strasse — Tempolimit 60 km/h"
+      "The Chase und der Mountain-Abschnitt: 174 Meter Höhenunterschied, Mauern statt Auslaufzonen",
+      "Im Alltag eine öffentliche Strasse — Tempolimit 60 km/h"
     ],
     "bilder": [
       "bathurst_1.jpg",
       "bathurst_2.jpg",
       "bathurst_3.jpg",
       "bathurst_4.jpg",
-      "bathurst_5.jpg"
+      "bathurst_5.jpg",
+      "bathurst_6.jpg",
+      "bathurst_7.jpg"
     ],
     "besonderheiten_en": [
       "The Chase and the Mountain section: 174 metres of elevation change, walls instead of run-off",
@@ -216,7 +217,7 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1922,
     "besonderheiten": [
-      "Der Tempel der Geschwindigkeit — hoechste Durchschnittsgeschwindigkeiten im Kalender",
+      "Der Tempel der Geschwindigkeit — höchste Durchschnittsgeschwindigkeiten im Kalender",
       "Parabolica und Curva Grande verlangen maximales Vertrauen ins Setup"
     ],
     "bilder": [
@@ -245,7 +246,7 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1948,
     "besonderheiten": [
-      "Weltberuehmte Kurvenkombination Maggotts-Becketts-Chapel",
+      "Weltberühmte Kurvenkombination Maggotts-Becketts-Chapel",
       "Ehemaliger Flugplatz, seit 1950 durchgehend im F1-Kalender"
     ],
     "bilder": [
@@ -253,7 +254,8 @@
       "silverstone_2.jpg",
       "silverstone_3.jpg",
       "silverstone_4.jpg",
-      "silverstone_5.jpg"
+      "silverstone_5.jpg",
+      "silverstone_6.jpg"
     ],
     "besonderheiten_en": [
       "World-famous Maggotts-Becketts-Chapel complex",
@@ -282,7 +284,9 @@
       "zolder_2.jpg",
       "zolder_3.jpg",
       "zolder_4.jpg",
-      "zolder_5.jpg"
+      "zolder_5.jpg",
+      "zolder_6.jpg",
+      "zolder_7.jpg"
     ],
     "besonderheiten_en": [
       "Technical, compact track with short straights",
@@ -304,14 +308,15 @@
     "eroeffnung": 1950,
     "besonderheiten": [
       "Paddock Hill Bend: schneller Bergab-Rechtsknick direkt nach Start/Ziel",
-      "Natuerliches Amphitheater-Gelaende mit exzellenter Streckensicht"
+      "Natürliches Amphitheater-Gelände mit exzellenter Streckensicht"
     ],
     "bilder": [
       "brandshatch_1.jpg",
       "brandshatch_2.jpg",
       "brandshatch_3.jpg",
       "brandshatch_4.jpg",
-      "brandshatch_5.jpg"
+      "brandshatch_5.jpg",
+      "brandshatch_6.jpg"
     ],
     "besonderheiten_en": [
       "Paddock Hill Bend: a fast downhill right-hander right after the start/finish",
@@ -332,8 +337,8 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1972,
     "besonderheiten": [
-      "Benannt nach dem 2011 verunglueckten MotoGP-Fahrer Marco Simoncelli",
-      "Direkt an der Adria-Kueste bei Rimini gelegen"
+      "Benannt nach dem 2011 verunglückten MotoGP-Fahrer Marco Simoncelli",
+      "Direkt an der Adria-Küste bei Rimini gelegen"
     ],
     "bilder": [
       "misano_1.jpg",
@@ -362,7 +367,7 @@
     "eroeffnung": 1970,
     "besonderheiten": [
       "Blau-rote Asphalt-Auslaufzonen statt klassischer Kiesbetten",
-      "Lange Mistral-Gerade, frueher durch eine Schikane unterteilt"
+      "Lange Mistral-Gerade, früher durch eine Schikane unterteilt"
     ],
     "bilder": [
       "paulricard_1.jpg",
@@ -390,15 +395,14 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1986,
     "besonderheiten": [
-      "Enge, kurvenreiche Strecke mit sehr wenig Ueberholmoeglichkeiten",
+      "Enge, kurvenreiche Strecke mit sehr wenig Überholmöglichkeiten",
       "Erster Grand Prix hinter dem ehemaligen Eisernen Vorhang"
     ],
     "bilder": [
       "hungaroring_1.jpg",
       "hungaroring_2.jpg",
       "hungaroring_3.jpg",
-      "hungaroring_4.jpg",
-      "hungaroring_5.jpg"
+      "hungaroring_4.jpg"
     ],
     "besonderheiten_en": [
       "Tight, twisty track with very few overtaking opportunities",
@@ -419,15 +423,16 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1948,
     "besonderheiten": [
-      "Steil ueberhoehte Kurven Tarzanbocht und Arie Luyendyk-Bocht",
-      "Liegt eingebettet in den Duenen an der niederlaendischen Nordseekueste"
+      "Steil überhöhte Kurven Tarzanbocht und Arie Luyendyk-Bocht",
+      "Liegt eingebettet in den Dünen an der niederländischen Nordseeküste"
     ],
     "bilder": [
       "zandvoort_1.jpg",
       "zandvoort_2.jpg",
       "zandvoort_3.jpg",
       "zandvoort_4.jpg",
-      "zandvoort_5.jpg"
+      "zandvoort_5.jpg",
+      "zandvoort_6.jpg"
     ],
     "besonderheiten_en": [
       "Steeply banked corners Tarzanbocht and Arie Luyendyk-Bocht",
@@ -449,14 +454,15 @@
     "eroeffnung": 1921,
     "besonderheiten": [
       "Eau Rouge/Raidillon: eine der ikonischsten Kurvenkombinationen im Motorsport",
-      "Mit gut 7 km die laengste Strecke im gesamten ACC-Streckenpool"
+      "Mit gut 7 km die längste Strecke im gesamten ACC-Streckenpool"
     ],
     "bilder": [
-      "spa_1.jpg",
-      "spa_2.jpg",
-      "spa_3.jpg",
+      "spa_5.jpg",
       "spa_4.jpg",
-      "spa_5.jpg"
+      "spa_3.jpg",
+      "spa_2.jpg",
+      "spa_6.jpg",
+      "spa_1.jpg"
     ],
     "besonderheiten_en": [
       "Eau Rouge/Raidillon: one of the most iconic corner sequences in motorsport",
@@ -477,7 +483,7 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1953,
     "besonderheiten": [
-      "Fuehrt durch den historischen Landschaftspark eines englischen Anwesens",
+      "Führt durch den historischen Landschaftspark eines englischen Anwesens",
       "Wellige Topografie mit schnellen Kuppen wie an Clay Hill"
     ],
     "bilder": [
@@ -507,13 +513,12 @@
     "eroeffnung": 1953,
     "besonderheiten": [
       "Ehemaliger Bomber-Flugplatz aus dem Zweiten Weltkrieg",
-      "Sehr schnelle, fliessende Streckenfuehrung mit langen Geraden"
+      "Sehr schnelle, fliessende Streckenführung mit langen Geraden"
     ],
     "bilder": [
-      "snetterton_1.jpg",
       "snetterton_2.jpg",
       "snetterton_3.jpg",
-      "snetterton_4.jpg",
+      "snetterton_1.jpg",
       "snetterton_5.jpg"
     ],
     "besonderheiten_en": [
@@ -536,7 +541,7 @@
     "eroeffnung": 1962,
     "besonderheiten": [
       "Einzige Kreuzungsstrecke (Figure-8-Layout) im gesamten Motorsport-Kalender",
-      "Beruehmte S-Kurven direkt nach Start/Ziel"
+      "Berühmte S-Kurven direkt nach Start/Ziel"
     ],
     "bilder": [
       "suzuka_1.jpg",
@@ -554,7 +559,7 @@
     "id": "kyalami",
     "name": "Kyalami Grand Prix Circuit",
     "kurzname": "Kyalami",
-    "land": "Suedafrika",
+    "land": "Südafrika",
     "flagge": "🇿🇦",
     "lat": -25.9894,
     "lng": 28.0731,
@@ -564,8 +569,8 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1961,
     "besonderheiten": [
-      "Liegt auf rund 1.460 m Hoehe – duennere Luft beeinflusst die Motorleistung",
-      "Ehemaliger Austragungsort des Suedafrika-Grand-Prix"
+      "Liegt auf rund 1.460 m Höhe – dünnere Luft beeinflusst die Motorleistung",
+      "Ehemaliger Austragungsort des Südafrika-Grand-Prix"
     ],
     "bilder": [
       "kyalami_1.jpg",
@@ -601,7 +606,9 @@
       "cota_2.jpg",
       "cota_3.jpg",
       "cota_4.jpg",
-      "cota_5.jpg"
+      "cota_5.jpg",
+      "cota_6.jpg",
+      "cota_7.jpg"
     ],
     "besonderheiten_en": [
       "One of only a handful of counter-clockwise circuits worldwide",
@@ -622,15 +629,16 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1909,
     "besonderheiten": [
-      "Kombiniert ein Stueck der legendaeren Oval-Steilkurve mit einem technischen Infield",
-      "Aktuelles Roadcourse-Layout seit 2014, laeuft entgegengesetzt zum Oval-Kurs"
+      "Kombiniert ein Stück der legendären Oval-Steilkurve mit einem technischen Infield",
+      "Aktuelles Roadcourse-Layout seit 2014, läuft entgegengesetzt zum Oval-Kurs"
     ],
     "bilder": [
       "indianapolis_1.jpg",
       "indianapolis_2.jpg",
       "indianapolis_3.jpg",
       "indianapolis_4.jpg",
-      "indianapolis_5.jpg"
+      "indianapolis_5.jpg",
+      "indianapolis_6.jpg"
     ],
     "besonderheiten_en": [
       "Combines part of the legendary banked oval with a technical infield",
@@ -651,15 +659,16 @@
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1948,
     "besonderheiten": [
-      "The Boot: einzigartige, stiefelfoermige Kurvenkombination",
-      "Eine der aeltesten durchgehend genutzten Rennstrecken der USA"
+      "The Boot: einzigartige, stiefelförmige Kurvenkombination",
+      "Eine der ältesten durchgehend genutzten Rennstrecken der USA"
     ],
     "bilder": [
       "watkinsglen_1.jpg",
       "watkinsglen_2.jpg",
       "watkinsglen_3.jpg",
       "watkinsglen_4.jpg",
-      "watkinsglen_5.jpg"
+      "watkinsglen_5.jpg",
+      "watkinsglen_6.jpg"
     ],
     "besonderheiten_en": [
       "The Boot: a unique, boot-shaped section of corners",
@@ -687,8 +696,7 @@
       "valencia_1.jpg",
       "valencia_2.jpg",
       "valencia_3.jpg",
-      "valencia_4.jpg",
-      "valencia_5.jpg"
+      "valencia_4.jpg"
     ],
     "besonderheiten_en": [
       "Tight, slow final chicane right before the start/finish",
@@ -697,7 +705,7 @@
   },
   {
     "id": "nordschleife",
-    "name": "Nuerburgring Nordschleife",
+    "name": "Nürburgring Nordschleife",
     "kurzname": "Nordschleife",
     "land": "Deutschland",
     "flagge": "🇩🇪",
@@ -709,20 +717,20 @@
     ],
     "bilderOrdner": "nordschleife",
     "laenge": "20.832 km",
-    "kurven": "ueber 170",
+    "kurven": "über 170",
     "richtung": "Im Uhrzeigersinn",
     "eroeffnung": 1927,
     "besonderheiten": [
-      "Bekannt als \"Gruene Hoelle\" – eine der anspruchsvollsten Strecken der Welt",
-      "Enthaelt die legendaere Karussell-Kurve sowie den Flugplatz-Sprung",
-      "Baulich Teil desselben Nuerburgring-Komplexes wie die benachbarte GP-Strecke, aber komplett eigenes Layout"
+      "Bekannt als \"Grüne Hölle\" – eine der anspruchsvollsten Strecken der Welt",
+      "Enthält die legendäre Karussell-Kurve sowie den Flugplatz-Sprung",
+      "Baulich Teil desselben Nürburgring-Komplexes wie die benachbarte GP-Strecke, aber komplett eigenes Layout"
     ],
     "bilder": [
-      "nordschleife_1.jpg",
+      "nordschleife_6.jpg",
+      "nordschleife_7.jpg",
+      "nordschleife_5.jpg",
       "nordschleife_2.jpg",
-      "nordschleife_3.jpg",
-      "nordschleife_4.jpg",
-      "nordschleife_5.jpg"
+      "nordschleife_1.jpg"
     ],
     "besonderheiten_en": [
       "Known as the \"Green Hell\" — one of the most demanding tracks in the world",
