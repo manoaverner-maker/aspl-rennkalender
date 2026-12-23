@@ -377,6 +377,13 @@
     "strecke": "Zolder",
     "eintraege": [
       {
+        "datei": "zolder_1.jpg",
+        "titel": "Zolder - Honda - 2026",
+        "autor": "Grunpfnul",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Zolder_-_Honda_-_2026.jpg"
+      },
+      {
         "datei": "zolder_2.jpg",
         "titel": "Camaro V8 Racing.jpg",
         "autor": "Poppo154",
@@ -384,11 +391,39 @@
         "quelle": "https://commons.wikimedia.org/wiki/File:Camaro_V8_Racing.jpg"
       },
       {
+        "datei": "zolder_3.jpg",
+        "titel": "Zolder - Cupra León TCR 2026",
+        "autor": "Grunpfnul",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Zolder_-_Cupra_Le%C3%B3n_TCR_2026.jpg"
+      },
+      {
         "datei": "zolder_4.jpg",
         "titel": "Audi R8 GT4.jpg",
         "autor": "Poppo154",
         "lizenz": "CC BY-SA 4.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:Audi_R8_GT4.jpg"
+      },
+      {
+        "datei": "zolder_5.jpg",
+        "titel": "Zolder - BMW M3 (E46) 2026",
+        "autor": "Grunpfnul",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Zolder_-_BMW_M3_(E46)_2026.jpg"
+      },
+      {
+        "datei": "zolder_6.jpg",
+        "titel": "Zolder - Zweikampf mit Schäden",
+        "autor": "Grunpfnul",
+        "lizenz": "CC BY-SA 4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Zolder_-_Zweikampf_mit_Sch%C3%A4den.jpg"
+      },
+      {
+        "datei": "zolder_7.jpg",
+        "titel": "Circuit Zolder 6-11-2008 16-29-22",
+        "autor": "Paul Hermans",
+        "lizenz": "CC BY-SA 3.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Circuit_Zolder_6-11-2008_16-29-22.jpg"
       }
     ]
   },
